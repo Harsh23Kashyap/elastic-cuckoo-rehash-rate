@@ -1,0 +1,16 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["ecpt-study-prefs"],
+  "steps": [
+    {"name": "choose seed 1003", "actions": [{"click": "[data-seed='1003']"}], "expect": [{"text": ["#result", "Selected: seed 1003"]}, {"count": ["[aria-pressed='true']", 1]}]},
+    {"name": "compare with seed 1001", "actions": [{"select": ["#compare", "1001"]}], "expect": [{"text": ["#result", "Compared: seed 1001"]}]},
+    {"name": "open methods", "actions": [{"click": "details summary"}], "expect": [{"visible": "details[open] p"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "export": {"before": [{"click": "[data-seed='1002']"}], "trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "colorSchemes": ["dark"],
+  "minTabStops": 8
+}

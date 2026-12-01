@@ -1,0 +1,226 @@
+{
+ "validator": "validate/validate_extension.py",
+ "inputs": {
+  "results/extension/rows.jsonl": "eafffb38555482c019000ad39916389ff0c543988172d0ecdff1a93dc1411d4b",
+  "results/extension-primary.json": "38e1e197b995f464297ab378f20229476ec9cc69e716c3fabe5b7ae86fde1360"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "input hash matches the hash recorded by the analysis",
+   "ok": true,
+   "detail": "eafffb38555482c019000ad39916389ff0c543988172d0ecdff1a93dc1411d4b"
+  },
+  {
+   "name": "10 rows, every row has exactly the protocol fields",
+   "ok": true,
+   "detail": "10 rows"
+  },
+  {
+   "name": "cohort and order: seeds 1000 to 1004, fixed then adaptive per seed, no duplicates",
+   "ok": true,
+   "detail": "[(1000, 'fixed'), (1000, 'adaptive'), (1001, 'fixed'), (1001, 'adaptive'), (1002, 'fixed'), (1002, 'adaptive'), (1003, 'fixed'), (1003, 'adaptive'), (1004, 'fixed'), (1004, 'adaptive')]"
+  },
+  {
+   "name": "inserts per trial equal 13516",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "failures = insert_failures + rehash_failures",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "0 <= resizing_failures <= failures",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "insert_failures <= inserts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "insert_attempts >= inserts (at least one attempt per insert)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "fixed arm resize lasts 8192 inserts (one step per insert over 8192 old slots)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "adaptive arm resize shorter than fixed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary.n_pairs recomputed equals reported",
+   "ok": true,
+   "detail": "recomputed 5, reported 5"
+  },
+  {
+   "name": "primary.fixed_failures recomputed equals reported",
+   "ok": true,
+   "detail": "recomputed [415, 413, 407, 386, 380], reported [415, 413, 407, 386, 380]"
+  },
+  {
+   "name": "primary.adaptive_failures recomputed equals reported",
+   "ok": true,
+   "detail": "recomputed [62, 67, 45, 55, 76], reported [62, 67, 45, 55, 76]"
+  },
+  {
+   "name": "primary.paired_differences recomputed equals reported",
+   "ok": true,
+   "detail": "recomputed [353, 346, 362, 331, 304], reported [353, 346, 362, 331, 304]"
+  },
+  {
+   "name": "primary.fixed_mean recomputed equals reported",
+   "ok": true,
+   "detail": "recomputed 400.2, reported 400.2"
+  },
+  {
+   "name": "primary.adaptive_mean recomputed equals reported",
+   "ok": true,
+   "detail": "recomputed 61.0, reported 61"
+  },
+  {
+   "name": "primary.mean_difference recomputed equals reported",
+   "ok": true,
+   "detail": "recomputed 339.2, reported 339.2"
+  },
+  {
+   "name": "primary.sd_difference recomputed equals reported",
+   "ok": true,
+   "detail": "recomputed 22.709, reported 22.709"
+  },
+  {
+   "name": "primary.half_width recomputed equals reported",
+   "ok": true,
+   "detail": "recomputed 28.192, reported 28.192"
+  },
+  {
+   "name": "primary.precision_floor recomputed equals reported",
+   "ok": true,
+   "detail": "recomputed 40.02, reported 40.02"
+  },
+  {
+   "name": "primary.precision_floor_met recomputed equals reported",
+   "ok": true,
+   "detail": "recomputed True, reported True"
+  },
+  {
+   "name": "primary.value recomputed equals reported",
+   "ok": true,
+   "detail": "recomputed 0.8476, reported 0.8476"
+  },
+  {
+   "name": "primary.ci95 recomputed equals reported",
+   "ok": true,
+   "detail": "recomputed [0.7771, 0.918], reported [0.7771, 0.918]"
+  },
+  {
+   "name": "primary.pairs_favouring_adaptive recomputed equals reported",
+   "ok": true,
+   "detail": "recomputed 5, reported 5"
+  },
+  {
+   "name": "primary.verdict recomputed equals reported",
+   "ok": true,
+   "detail": "recomputed supported, reported supported"
+  },
+  {
+   "name": "primary.t is 2.776 and target 0.50",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "secondary.fixed_resize_window_share recomputed equals reported",
+   "ok": true,
+   "detail": "recomputed {'1000': [368, 415], '1001': [351, 413], '1002': [370, 407], '1003': [342, 386], '1004': [311, 380]}"
+  },
+  {
+   "name": "secondary.fixed_resize_window_share_pooled recomputed equals reported",
+   "ok": true,
+   "detail": "recomputed 0.8706"
+  },
+  {
+   "name": "secondary.resize_inserts recomputed equals reported",
+   "ok": true,
+   "detail": "recomputed {'fixed': [8192, 8192, 8192, 8192, 8192], 'adaptive': [144, 141, 150, 131, 228]}"
+  },
+  {
+   "name": "secondary.rehash_attempts recomputed equals reported",
+   "ok": true,
+   "detail": "recomputed {'fixed': [29261, 27779, 27061, 28448, 28239], 'adaptive': [10240, 10147, 10103, 9818, 9982]}"
+  },
+  {
+   "name": "secondary.insert_attempts recomputed equals reported",
+   "ok": true,
+   "detail": "recomputed {'fixed': [51789, 52012, 50073, 50145, 51673], 'adaptive': [24795, 25852, 24351, 25062, 25990]}"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder two rows",
+   "rejected": true
+  },
+  {
+   "name": "reorder two rows (recorded hash also rewritten)",
+   "rejected": true
+  },
+  {
+   "name": "score change on one trial",
+   "rejected": true
+  },
+  {
+   "name": "score change on one trial (recorded hash also rewritten)",
+   "rejected": true
+  },
+  {
+   "name": "membership change: drop a trial",
+   "rejected": true
+  },
+  {
+   "name": "membership change: drop a trial (recorded hash also rewritten)",
+   "rejected": true
+  },
+  {
+   "name": "membership change: dev seed substituted",
+   "rejected": true
+  },
+  {
+   "name": "membership change: dev seed substituted (recorded hash also rewritten)",
+   "rejected": true
+  },
+  {
+   "name": "label flip between arms of one seed",
+   "rejected": true
+  },
+  {
+   "name": "label flip between arms of one seed (recorded hash also rewritten)",
+   "rejected": true
+  },
+  {
+   "name": "count identity broken",
+   "rejected": true
+  },
+  {
+   "name": "count identity broken (recorded hash also rewritten)",
+   "rejected": true
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 0.8476,
+  "ci95": [
+   0.7771,
+   0.918
+  ],
+  "verdict": "supported",
+  "fixed_mean": 400.2,
+  "adaptive_mean": 61.0
+ },
+ "not_checked": "the walk itself: no independent reimplementation of insertion was written (quick depth)"
+}

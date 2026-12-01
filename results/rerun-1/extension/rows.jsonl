@@ -1,0 +1,10 @@
+{"seed": 1000, "arm": "fixed", "inserts": 13516, "failures": 415, "insert_failures": 283, "rehash_failures": 132, "insert_attempts": 51789, "rehash_attempts": 29261, "resizing_inserts": 8192, "resizing_failures": 368}
+{"seed": 1000, "arm": "adaptive", "inserts": 13516, "failures": 62, "insert_failures": 48, "rehash_failures": 14, "insert_attempts": 24795, "rehash_attempts": 10240, "resizing_inserts": 144, "resizing_failures": 15}
+{"seed": 1001, "arm": "fixed", "inserts": 13516, "failures": 413, "insert_failures": 294, "rehash_failures": 119, "insert_attempts": 52012, "rehash_attempts": 27779, "resizing_inserts": 8192, "resizing_failures": 351}
+{"seed": 1001, "arm": "adaptive", "inserts": 13516, "failures": 67, "insert_failures": 62, "rehash_failures": 5, "insert_attempts": 25852, "rehash_attempts": 10147, "resizing_inserts": 141, "resizing_failures": 5}
+{"seed": 1002, "arm": "fixed", "inserts": 13516, "failures": 407, "insert_failures": 283, "rehash_failures": 124, "insert_attempts": 50073, "rehash_attempts": 27061, "resizing_inserts": 8192, "resizing_failures": 370}
+{"seed": 1002, "arm": "adaptive", "inserts": 13516, "failures": 45, "insert_failures": 37, "rehash_failures": 8, "insert_attempts": 24351, "rehash_attempts": 10103, "resizing_inserts": 150, "resizing_failures": 8}
+{"seed": 1003, "arm": "fixed", "inserts": 13516, "failures": 386, "insert_failures": 263, "rehash_failures": 123, "insert_attempts": 50145, "rehash_attempts": 28448, "resizing_inserts": 8192, "resizing_failures": 342}
+{"seed": 1003, "arm": "adaptive", "inserts": 13516, "failures": 55, "insert_failures": 45, "rehash_failures": 10, "insert_attempts": 25062, "rehash_attempts": 9818, "resizing_inserts": 131, "resizing_failures": 10}
+{"seed": 1004, "arm": "fixed", "inserts": 13516, "failures": 380, "insert_failures": 250, "rehash_failures": 130, "insert_attempts": 51673, "rehash_attempts": 28239, "resizing_inserts": 8192, "resizing_failures": 311}
+{"seed": 1004, "arm": "adaptive", "inserts": 13516, "failures": 76, "insert_failures": 69, "rehash_failures": 7, "insert_attempts": 25990, "rehash_attempts": 9982, "resizing_inserts": 228, "resizing_failures": 7}

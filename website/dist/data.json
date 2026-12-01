@@ -1,0 +1,260 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "On 5 of 5 sealed evaluation seeds, the adaptive rehash rule from the paper's Section 4 text cut total insertion failures per trial by 0.848 against the fixed one-step rule in the released C code (95% interval 0.777 to 0.918).",
+   "display_values": [
+    "5",
+    "0.848",
+    "95",
+    "0.777",
+    "0.918"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Setting: 2 ways, 4096 slots per way, rt 0.6, k 4, 32-attempt cap, 13516 inserts per trial.",
+   "display_values": [
+    "2",
+    "4096",
+    "0.6",
+    "4",
+    "32",
+    "13516"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "The adaptive arm averaged 61.0 failures per trial and the fixed control 400.2 (305 and 2001 failures over 5 trials).",
+   "display_values": [
+    "61.0",
+    "400.2",
+    "305",
+    "2001",
+    "5"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "All 5 of 5 paired trials favour the adaptive rule; paired differences were 353, 346, 362, 331 and 304 failures.",
+   "display_values": [
+    "5",
+    "353",
+    "346",
+    "362",
+    "331",
+    "304"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "The interval half-width was 28.2 failures, under the 40.0 precision floor, and the lower bound cleared the sealed 0.50 target.",
+   "display_values": [
+    "28.2",
+    "40.0",
+    "0.50"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "1742 of the fixed arm's 2001 failures (0.871) fall inside the resize window.",
+   "display_values": [
+    "1742",
+    "2001",
+    "0.871"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "The resize lasts 8192 inserts under the fixed rule and 131 to 228 inserts under the adaptive rule.",
+   "display_values": [
+    "8192",
+    "131",
+    "228"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "The adaptive rule used fewer rehash attempts per trial (9818 to 10240 against 27061 to 29261) and fewer insert attempts (24351 to 25990 against 50073 to 52012).",
+   "display_values": [
+    "9818",
+    "10240",
+    "27061",
+    "29261",
+    "24351",
+    "25990",
+    "50073",
+    "52012"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "A separate validator passed 31 of 31 checks and rejected 12 of 12 planted corruptions.",
+   "display_values": [
+    "31",
+    "12"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "A clean rerun matched 828 of 828 compared fields exactly.",
+   "display_values": [
+    "828"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "The Figure 13 peaks reproduce at k 4: Elastic Total 5.95, Insert 3.58, Rehash 2.41, against plot readings of about 5.8, 3.6 and 2.2.",
+   "display_values": [
+    "13",
+    "4",
+    "5.95",
+    "3.58",
+    "2.41",
+    "5.8",
+    "3.6",
+    "2.2"
+   ]
+  },
+  {
+   "id": "C12",
+   "text": "The drop to 1 attempt after the resize does not reproduce at the stated k 4 (mean 2.03 over bins 1.65 to 1.95) but does at k 256 (1.007), the value the C code uses under BLAKE2.",
+   "display_values": [
+    "1",
+    "4",
+    "2.03",
+    "1.65",
+    "1.95",
+    "256",
+    "1.007",
+    "2"
+   ]
+  },
+  {
+   "id": "C13",
+   "text": "With a 32-attempt cap, 3-ary failures start at occupancy 0.65 where the text says 0.8, and the 3-ary elastic table had 3 failures over 5 trials of 24576 inserts where the text reports none; the C code caps walks at 64 attempts, a setup difference we did not test.",
+   "display_values": [
+    "32",
+    "3",
+    "0.65",
+    "0.8",
+    "5",
+    "24576",
+    "64"
+   ]
+  },
+  {
+   "id": "C14",
+   "text": "The result covers one configuration in a Python model; it says nothing about 3-ary tables, other attempt caps, other table sizes or hardware page walks.",
+   "display_values": [
+    "3"
+   ]
+  },
+  {
+   "id": "C15",
+   "text": "Per evaluation seed (1000, 1001, 1002, 1003, 1004): fixed control failures 415, 413, 407, 386, 380, of which 368, 351, 370, 342, 311 fell inside the resize window; adaptive failures 62, 67, 45, 55, 76, of which 15, 5, 8, 10, 7 fell inside its resize window of 144, 141, 150, 131, 228 inserts.",
+   "display_values": [
+    "1000",
+    "1001",
+    "1002",
+    "1003",
+    "1004",
+    "415",
+    "413",
+    "407",
+    "386",
+    "380",
+    "368",
+    "351",
+    "370",
+    "342",
+    "311",
+    "62",
+    "67",
+    "45",
+    "55",
+    "76",
+    "15",
+    "5",
+    "8",
+    "10",
+    "7",
+    "144",
+    "141",
+    "150",
+    "131",
+    "228"
+   ]
+  }
+ ],
+ "seeds": [
+  {
+   "seed": 1000,
+   "fixed": {
+    "failures": 415,
+    "resizing_failures": 368,
+    "resizing_inserts": 8192
+   },
+   "adaptive": {
+    "failures": 62,
+    "resizing_failures": 15,
+    "resizing_inserts": 144
+   }
+  },
+  {
+   "seed": 1001,
+   "fixed": {
+    "failures": 413,
+    "resizing_failures": 351,
+    "resizing_inserts": 8192
+   },
+   "adaptive": {
+    "failures": 67,
+    "resizing_failures": 5,
+    "resizing_inserts": 141
+   }
+  },
+  {
+   "seed": 1002,
+   "fixed": {
+    "failures": 407,
+    "resizing_failures": 370,
+    "resizing_inserts": 8192
+   },
+   "adaptive": {
+    "failures": 45,
+    "resizing_failures": 8,
+    "resizing_inserts": 150
+   }
+  },
+  {
+   "seed": 1003,
+   "fixed": {
+    "failures": 386,
+    "resizing_failures": 342,
+    "resizing_inserts": 8192
+   },
+   "adaptive": {
+    "failures": 55,
+    "resizing_failures": 10,
+    "resizing_inserts": 131
+   }
+  },
+  {
+   "seed": 1004,
+   "fixed": {
+    "failures": 380,
+    "resizing_failures": 311,
+    "resizing_inserts": 8192
+   },
+   "adaptive": {
+    "failures": 76,
+    "resizing_failures": 7,
+    "resizing_inserts": 228
+   }
+  }
+ ],
+ "data_sha256": "baf26acf4e7c221f2d8fafcfa59873c4898c3196931ba9af46a0502a115c3b5c"
+}

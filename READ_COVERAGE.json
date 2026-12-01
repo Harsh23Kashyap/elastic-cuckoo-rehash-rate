@@ -1,0 +1,60 @@
+{
+  "paper": {
+    "title": "Elastic Cuckoo Page Tables: Rethinking Virtual Memory Translation for Parallelism",
+    "version": "ASPLOS 2020, DOI 10.1145/3373376.3378493 (author copy from the CMU homepage)",
+    "url": "https://www.cs.cmu.edu/~dskarlat/publications/cuckoo_asplos20.pdf",
+    "pdf_sha256": "b42daec369f1ccdc16b9861bf0039df1e1670455155429e7d0c2ab255b10098b"
+  },
+  "depth": "express",
+  "sections_read": [
+    "Abstract",
+    "1 Introduction (page 1 part)",
+    "2.3 Cuckoo Hashing",
+    "3 Rethinking Page Tables",
+    "4 Elastic Cuckoo Hashing (4.1 Intuitive Operation, 4.2 Detailed Algorithms, Hash Table Resize)",
+    "7 Evaluation Methodology (Table 2 parameters)",
+    "8.1 Elastic Cuckoo Hashing Characterization",
+    "8.2 Elastic Cuckoo Page Table Performance (text only)",
+    "8.3.4 Comparison to 2-ary Cuckoo Page Tables",
+    "10 Conclusion",
+    "Appendix A: Multiplicative Factor"
+  ],
+  "pages_total": 16,
+  "pages_read": 7,
+  "pages_skimmed": 9,
+  "pages_read_list": [1, 4, 5, 6, 11, 12, 14],
+  "pages_skimmed_list": [2, 3, 7, 8, 9, 10, 13, 15, 16],
+  "figures_total": 18,
+  "figures_inspected": [
+    "Figure 4 (page 4, rendered as image at 200 dpi): d-ary cuckoo insertion attempts and failure probability vs occupancy",
+    "Figure 13 (page 11, rendered as image at 200 dpi): elastic cuckoo hashing characterization",
+    "Figures 3, 5, 6, 7 (text extraction only): algorithm diagrams",
+    "Table 2 (page 11, text extraction): architectural and ECPT parameters"
+  ],
+  "code": {
+    "repo": "https://github.com/dskarlatos/ElasticCuckooHashing",
+    "commit": "1c9680c30fa2960bf38d55c6ba9e6e7128726885",
+    "license": "MIT",
+    "files_read": [
+      {"path": "LICENSE", "lines": 21},
+      {"path": "README.md", "lines": 41},
+      {"path": "makefile", "lines": 11},
+      {"path": "elastic_cuckoo_table.c (rehash, evaluate_elasticity, insert_elastic, gen_hash, simple_example; lines 92-180, 294-365, 450-484, 522-576)", "lines": 251},
+      {"path": "elastic_cuckoo_table.h (struct and prototype declarations, via grep)", "lines": 60}
+    ]
+  },
+  "excluded": [
+    {"path": "blake2b-ref.c, blake2.h, blake2-impl.h", "reason": "third-party BLAKE2 reference hash; Python hashlib.blake2b replaces it"},
+    {"path": "city.c, city.h", "reason": "third-party CityHash; not used by the figures (the paper uses BLAKE)"},
+    {"path": "elastic_cuckoo_table.c: create, destroy, delete, find, printTable, main", "reason": "not on the path that produces insertion-attempt counts"},
+    {"path": "paper Sections 5, 6, 8.2 figures, 8.3.1 to 8.3.3", "reason": "page-table hardware and full-system simulation results; not reproduced"}
+  ],
+  "open_questions": [
+    "Figure 13 gives no table of values; peak values are read off the plot (Elastic Total about 5.8 near occupancy 0.75) and carry reading error.",
+    "The paper says 32 attempts define a failure; the released code uses MAX_RETRIES 64. Which value produced Figure 13 is not stated.",
+    "Occupancy beyond 1 in Figure 13 is measured relative to the original table size; the exact normalisation is not defined in the text.",
+    "How many trials or keys per occupancy point produced Figures 4 and 13 is not stated.",
+    "In insert_elastic, when MAX_RETRIES is reached the last displaced element is not reinserted and no failure is returned to the caller; whether the figure counted these as failures is not stated.",
+    "The text says that during resizing, if the live region's used fraction exceeds the triggering fraction, several elements are rehashed per insert; the released rehash() moves a fixed 'swaps' count. Which rule Figure 13 used is not stated."
+  ]
+}

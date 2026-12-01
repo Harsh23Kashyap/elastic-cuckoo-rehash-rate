@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>Resize windows in elastic cuckoo page tables: an independent study</title>
+  <meta name="description" content="A reproduction of Elastic Cuckoo Page Tables and a test of how fast the resize should finish.">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <main id="main">
+    <header class="masthead">
+      <p class="kicker">Independent study of Skarlatos, Kokolis, Xu and Torrellas, ASPLOS 2020</p>
+      <h1>How fast should an elastic cuckoo page table finish its resize?</h1>
+    </header>
+
+    <section class="lead" aria-labelledby="lead-h">
+      <div class="lead-text">
+        <h2 id="lead-h">The question and what the paper showed</h2>
+        <p>Elastic Cuckoo Page Tables replace the radix page-table walk with hashed lookups that can run in parallel. To grow without stopping, a table resizes gradually: each new insert also moves a few old entries to the new table, so for a while both tables are live. The paper's Figure 13 shows attempts per insert rising toward the resize and falling once it completes.</p>
+        <p>Our question: in the released code the move rate is fixed at one entry per insert, while the paper's Section 4 text describes a rate that adapts to occupancy. Does the adaptive rule cut insertion failures?</p>
+        <h2>Our finding, 2-ary elastic table, rt 0.6, k 4</h2>
+        <p class="finding">On 5 of 5 sealed evaluation seeds the adaptive rule cut failures per trial by <strong>0.848</strong> (95% interval 0.777 to 0.918).</p>
+        <p>Control: the fixed one-step rule averaged 400.2 failures per trial, the adaptive rule 61.0 (2001 and 305 failures over 5 trials of 13516 inserts).</p>
+        <p><a class="action" href="#bench">Inspect a seed on the bench</a></p>
+      </div>
+      <figure class="lead-figure" aria-labelledby="lead-fig-cap">
+        <div id="lead-rule"></div>
+        <figcaption id="lead-fig-cap">One saved seed. Upper rule: how many inserts the resize lasted, on a scale of 8192 inserts. Lower bar: that arm's failures, with the share inside the resize window filled.</figcaption>
+      </figure>
+    </section>
+
+    <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+    <div id="error" class="error" hidden>
+      <p>The saved results could not be loaded. The file data.json was missing or not in the expected format, so no numbers are shown.</p>
+      <button id="retry" type="button">Retry</button>
+    </div>
+
+    <div class="halves">
+      <section class="half" aria-labelledby="paper-h">
+        <h2 id="paper-h">The paper: elastic cuckoo hashing as a page table</h2>
+        <p>What it set out to do: cut the serial memory accesses of a radix page walk by storing translations in d-ary cuckoo hash tables that the hardware probes in parallel, and resize those tables without a stop-the-world rehash.</p>
+        <p>Method in plain terms: each key has one candidate slot per way. An insert that finds all slots full evicts a resident and re-inserts it elsewhere, up to an attempt cap. When occupancy passes a threshold, a table twice the size is allocated and entries migrate a few per insert.</p>
+        <h3>What we reproduced: Figure 13, 3-ary elastic, rt 0.6, k 4</h3>
+        <p>In a Python reimplementation of the authors' MIT-licensed C code, the Figure 13 peaks reproduce: Total 5.95, Insert 3.58, Rehash 2.41 attempts, against plot readings of about 5.8, 3.6 and 2.2.</p>
+        <h3>Where our runs differ: 32-attempt cap, 4096 slots per way</h3>
+        <ul>
+          <li>The drop to 1 attempt after the resize does not appear at k 4 (mean 2.03 over bins 1.65 to 1.95) but does at k 256 (1.007), the value the C code uses under BLAKE2.</li>
+          <li>With a 32-attempt cap, 3-ary failures begin at occupancy 0.65 where the text says 0.8, and the 3-ary elastic table had 3 failures over 5 trials of 24576 inserts. The C code caps walks at 64 attempts; we did not test that setting.</li>
+        </ul>
+      </section>
+
+      <section class="half" aria-labelledby="ours-h">
+        <h2 id="ours-h">Our extension: adaptive rehash rate, 2-ary elastic, rt 0.6, k 4</h2>
+        <p>Setting: 2 ways, 4096 slots per way, rt 0.6, k 4, 32-attempt cap, 13516 inserts per trial. The arms differ only in how many old entries each insert moves during the resize.</p>
+        <ul>
+          <li>All 5 of 5 paired trials favour the adaptive rule; paired differences 353, 346, 362, 331 and 304 failures.</li>
+          <li>Under the fixed rule the resize lasts 8192 inserts, and 1742 of the 2001 fixed-arm failures (0.871) fall inside that window. Under the adaptive rule it lasts 131 to 228 inserts.</li>
+          <li>The adaptive rule also used fewer rehash attempts per trial (9818 to 10240 against 27061 to 29261).</li>
+          <li>Interval half-width 28.2 failures, under the 40.0 precision floor; the lower bound clears the sealed 0.50 target.</li>
+        </ul>
+      </section>
+    </div>
+
+    <section id="bench" class="bench" aria-labelledby="bench-h" tabindex="-1">
+      <h2 id="bench-h">Seed bench: our extension, one evaluation seed at a time</h2>
+      <p>Pick a sealed evaluation seed to see both arms on it, pick a second seed to compare, then export the record. The checker in website/tools/check_export.py verifies the export against the shipped data.</p>
+      <div id="app" hidden></div>
+    </section>
+
+    <section class="chart-sec" aria-labelledby="chart-h">
+      <h2 id="chart-h">Failures per trial on each evaluation seed, 2-ary elastic, rt 0.6, k 4</h2>
+      <div id="chart"></div>
+    </section>
+
+    <section class="disclosures" aria-label="Methods, limits, evidence and sources">
+      <details>
+        <summary>Methods</summary>
+        <p>The C code uses the x86 rdrand instruction and does not build on Apple Silicon, so the table was reimplemented in Python with BLAKE2 hashing. The protocol and code were sealed before the evaluation seeds ran. One run, no amendment. A separate validator passed 31 of 31 checks and rejected 12 of 12 planted corruptions; a clean rerun matched 828 of 828 compared fields exactly.</p>
+      </details>
+      <details>
+        <summary>Limits</summary>
+        <p>The result covers one configuration in a Python model; it says nothing about 3-ary tables, other attempt caps, other table sizes or hardware page walks. Failure counts are not page-walk latency. The adaptive rule follows our reading of the Section 4 text.</p>
+      </details>
+      <details>
+        <summary>Evidence</summary>
+        <p>Every number on this page is a claim in claims.json with evidence pointers into results/. The per-seed rows come from results/extension/rows.jsonl, checked by the validator before this page was built.</p>
+      </details>
+      <details>
+        <summary>Sources and licenses</summary>
+        <p>Paper: Dimitrios Skarlatos, Apostolos Kokolis, Tianyin Xu, Josep Torrellas, Elastic Cuckoo Page Tables: Rethinking Virtual Memory Translation for Parallelism, ASPLOS 2020. Code: the authors' release on GitHub, MIT license, reimplemented rather than copied. Design review used the Unslop signs list by Damir Sokolovsky, CC BY 4.0.</p>
+      </details>
+    </section>
+  </main>
+  <footer>
+    <p>Built by Harsh Kashyap.</p>
+    <p>An independent study of Elastic Cuckoo Page Tables (ASPLOS 2020); not affiliated with or endorsed by its authors.</p>
+  </footer>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

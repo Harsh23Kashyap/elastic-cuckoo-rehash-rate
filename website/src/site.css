@@ -1,0 +1,68 @@
+:root {
+  --page: #f6f4ee; --sheet: #ffffff; --ink: #1c1b19; --muted: #5a564e; --accent: #b809b8; --on-accent: #ffffff;
+  --fixed: #6f6a60; --line: rgba(90, 86, 78, 0.22);
+  --serif: Palatino, "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  --label: Verdana, Geneva, sans-serif;
+  --mono: "Andale Mono", Menlo, ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --page: #16151a; --sheet: #201f25; --ink: #ecebe6; --muted: #a9a59b; --accent: #e57ae5; --on-accent: #16151a; --fixed: #8d887d; --line: rgba(169, 165, 155, 0.25); }
+}
+html { background: var(--page); color: var(--ink); }
+body { margin: 0; font-family: var(--serif); font-size: 1.0625rem; line-height: 1.55; background: var(--page); color: var(--ink); }
+main, footer { max-width: 72rem; margin: 0 auto; padding: 0 min(1.5rem, 4vw); }
+p, li { max-width: 68ch; }
+h1, h2, h3 { font-weight: 500; line-height: 1.2; }
+h1 { font-size: min(2.1rem, 8vw); margin: 0.5rem 0 1.5rem; max-width: 30ch; }
+h2 { font-size: 1.35rem; margin: 1.5rem 0 0.5rem; }
+h3 { font-size: 1.1rem; margin: 1.25rem 0 0.25rem; }
+a { color: var(--accent); }
+.kicker, .muted, figcaption, legend, label, summary, .rule-label, th { font-family: var(--label); font-size: 0.85rem; color: var(--muted); }
+.masthead { padding-top: 2.5rem; border-bottom: 1px solid var(--line); }
+.num, td, .chart-rows { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.finding { font-size: 1.2rem; }
+.finding strong { color: var(--accent); font-weight: 500; }
+.action { font-family: var(--label); font-size: 0.95rem; }
+.lead { display: flex; flex-wrap: wrap; gap: 2.5rem; padding: 1rem 0 2rem; }
+.lead-text { flex: 1 1 26rem; min-width: 0; }
+.lead-figure { flex: 1 1 22rem; min-width: 0; margin: 1.5rem 0 0; background: var(--sheet); border: 1px solid var(--line); padding: min(1.5rem, 4vw); align-self: start; }
+.halves { display: flex; flex-wrap: wrap; gap: 2.5rem; border-top: 1px solid var(--line); }
+.half { flex: 1 1 24rem; min-width: 0; }
+.bench, .chart-sec, .disclosures { border-top: 1px solid var(--line); margin-top: 2rem; padding-top: 0.5rem; }
+.sheet { background: var(--sheet); border: 1px solid var(--line); padding: min(1.5rem, 4vw); min-width: 0; }
+.sheet h3 { margin-top: 0; font-size: min(1.1rem, 6vw); }
+.legend { margin: 0; }
+table { border-collapse: collapse; width: 100%; }
+caption { text-align: left; font-family: var(--label); font-size: 0.8rem; color: var(--muted); padding-bottom: 0.5rem; }
+th, td { text-align: left; padding: 0.5rem 0.75rem 0.5rem 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+td { color: var(--ink); }
+.seed-pick { border: 0; padding: 0; margin: 1rem 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.seed-pick legend { margin-bottom: 0.5rem; }
+button, select { font-family: var(--mono); font-size: 0.95rem; min-height: 44px; min-width: 44px; padding: 0 1rem; border: 1px solid var(--muted); background: var(--sheet); color: var(--ink); border-radius: 4px; cursor: pointer; }
+button:hover, select:hover { background: var(--page); }
+button:focus-visible, select:focus-visible, a:focus-visible, summary:focus-visible, [tabindex]:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+button[aria-pressed="true"], button.primary { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+button.primary { font-family: var(--label); }
+.controls { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; margin-bottom: 1.5rem; }
+.controls label { font-size: 0.9rem; }
+.rule { width: 100%; height: auto; display: block; margin: 0.75rem 0; }
+.track { fill: var(--line); }
+.mark-fixed { fill: var(--fixed); }
+.mark-adaptive { fill: var(--accent); }
+.fail-outline { fill: none; stroke: var(--muted); stroke-width: 1; }
+.legend dt { font-family: var(--label); font-size: 0.85rem; color: var(--muted); }
+.legend dd { margin: 0 0 0.5rem; }
+.chart { width: 100%; min-width: 22rem; height: auto; display: block; }
+.grid { stroke: var(--line); stroke-width: 1; }
+.pair-line { stroke: var(--muted); stroke-width: 1; }
+.dot-fixed { fill: var(--fixed); }
+.dot-adaptive { fill: var(--accent); }
+.chart-rows { list-style: none; padding: 0; font-size: 0.9rem; }
+.chart-fig { margin: 0; }
+details { border-bottom: 1px solid var(--line); padding: 0.75rem 0; }
+summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-size: 0.95rem; color: var(--ink); }
+.error { background: var(--sheet); border: 1px solid var(--muted); padding: 1rem 1.5rem; margin: 1rem 0; }
+footer { border-top: 1px solid var(--line); margin-top: 3rem; padding-top: 1rem; padding-bottom: 2rem; font-family: var(--label); font-size: 0.85rem; color: var(--muted); }
+.num, td, .chart-rows, button, select { hyphens: none; }
+button.text-btn { font-family: var(--label); }
+#status { font-family: var(--label); font-size: 0.85rem; color: var(--muted); }

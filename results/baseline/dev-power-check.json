@@ -1,0 +1,84 @@
+{
+ "0.6": {
+  "rows": [
+   {
+    "seed": 0,
+    "resizing_inserts": 8192,
+    "failures": 383,
+    "early_failures": 212,
+    "rate_per_1000": 46.7529296875
+   },
+   {
+    "seed": 1,
+    "resizing_inserts": 8192,
+    "failures": 394,
+    "early_failures": 160,
+    "rate_per_1000": 48.095703125
+   },
+   {
+    "seed": 2,
+    "resizing_inserts": 8192,
+    "failures": 385,
+    "early_failures": 161,
+    "rate_per_1000": 46.9970703125
+   },
+   {
+    "seed": 3,
+    "resizing_inserts": 8192,
+    "failures": 377,
+    "early_failures": 165,
+    "rate_per_1000": 46.0205078125
+   },
+   {
+    "seed": 4,
+    "resizing_inserts": 8192,
+    "failures": 320,
+    "early_failures": 149,
+    "rate_per_1000": 39.0625
+   }
+  ],
+  "mean": 45.3857421875,
+  "sd": 3.612332606149715
+ },
+ "0.4": {
+  "rows": [
+   {
+    "seed": 0,
+    "resizing_inserts": 8192,
+    "failures": 21,
+    "early_failures": 0,
+    "rate_per_1000": 2.5634765625
+   },
+   {
+    "seed": 1,
+    "resizing_inserts": 8192,
+    "failures": 44,
+    "early_failures": 3,
+    "rate_per_1000": 5.37109375
+   },
+   {
+    "seed": 2,
+    "resizing_inserts": 8192,
+    "failures": 32,
+    "early_failures": 0,
+    "rate_per_1000": 3.90625
+   },
+   {
+    "seed": 3,
+    "resizing_inserts": 8192,
+    "failures": 29,
+    "early_failures": 2,
+    "rate_per_1000": 3.5400390625
+   },
+   {
+    "seed": 4,
+    "resizing_inserts": 8192,
+    "failures": 35,
+    "early_failures": 1,
+    "rate_per_1000": 4.2724609375
+   }
+  ],
+  "mean": 3.9306640625,
+  "sd": 1.0264073735145463
+ }
+}

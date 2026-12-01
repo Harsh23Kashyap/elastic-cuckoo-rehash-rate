@@ -1,0 +1,119 @@
+{
+ "primary": {
+  "name": "reduction in total failures per trial, (fixed - adaptive) / fixed mean",
+  "n_pairs": 5,
+  "fixed_failures": [
+   415,
+   413,
+   407,
+   386,
+   380
+  ],
+  "adaptive_failures": [
+   62,
+   67,
+   45,
+   55,
+   76
+  ],
+  "paired_differences": [
+   353,
+   346,
+   362,
+   331,
+   304
+  ],
+  "fixed_mean": 400.2,
+  "adaptive_mean": 61,
+  "mean_difference": 339.2,
+  "sd_difference": 22.709,
+  "t": 2.776,
+  "half_width": 28.192,
+  "precision_floor": 40.02,
+  "precision_floor_met": true,
+  "value": 0.8476,
+  "ci95": [
+   0.7771,
+   0.918
+  ],
+  "target": 0.5,
+  "pairs_favouring_adaptive": 5,
+  "verdict": "supported"
+ },
+ "secondary": {
+  "fixed_resize_window_share": {
+   "1000": [
+    368,
+    415
+   ],
+   "1001": [
+    351,
+    413
+   ],
+   "1002": [
+    370,
+    407
+   ],
+   "1003": [
+    342,
+    386
+   ],
+   "1004": [
+    311,
+    380
+   ]
+  },
+  "fixed_resize_window_share_pooled": 0.8706,
+  "resize_inserts": {
+   "fixed": [
+    8192,
+    8192,
+    8192,
+    8192,
+    8192
+   ],
+   "adaptive": [
+    144,
+    141,
+    150,
+    131,
+    228
+   ]
+  },
+  "rehash_attempts": {
+   "fixed": [
+    29261,
+    27779,
+    27061,
+    28448,
+    28239
+   ],
+   "adaptive": [
+    10240,
+    10147,
+    10103,
+    9818,
+    9982
+   ]
+  },
+  "insert_attempts": {
+   "fixed": [
+    51789,
+    52012,
+    50073,
+    50145,
+    51673
+   ],
+   "adaptive": [
+    24795,
+    25852,
+    24351,
+    25062,
+    25990
+   ]
+  }
+ },
+ "input_sha256": {
+  "results/extension/rows.jsonl": "eafffb38555482c019000ad39916389ff0c543988172d0ecdff1a93dc1411d4b"
+ }
+}

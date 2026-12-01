@@ -1,0 +1,1069 @@
+{
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "size_per_way": 4096,
+ "attempt_cap": 32,
+ "bin_width": 0.05,
+ "seconds": 13.76,
+ "fig4": {
+  "2": {
+   "0.0": {
+    "inserts": 2050,
+    "mean_attempts": 1.0253658536585366,
+    "failure_fraction": 0.0
+   },
+   "0.05": {
+    "inserts": 2050,
+    "mean_attempts": 1.1053658536585367,
+    "failure_fraction": 0.0
+   },
+   "0.1": {
+    "inserts": 2045,
+    "mean_attempts": 1.1418092909535453,
+    "failure_fraction": 0.0
+   },
+   "0.15": {
+    "inserts": 2050,
+    "mean_attempts": 1.237560975609756,
+    "failure_fraction": 0.0
+   },
+   "0.2": {
+    "inserts": 2045,
+    "mean_attempts": 1.3662591687041565,
+    "failure_fraction": 0.0
+   },
+   "0.25": {
+    "inserts": 2050,
+    "mean_attempts": 1.444390243902439,
+    "failure_fraction": 0.0
+   },
+   "0.3": {
+    "inserts": 2050,
+    "mean_attempts": 1.6834146341463414,
+    "failure_fraction": 0.0
+   },
+   "0.35": {
+    "inserts": 2045,
+    "mean_attempts": 1.9599022004889977,
+    "failure_fraction": 0.0
+   },
+   "0.4": {
+    "inserts": 2050,
+    "mean_attempts": 2.281463414634146,
+    "failure_fraction": 0.0
+   },
+   "0.45": {
+    "inserts": 2053,
+    "mean_attempts": 3.131514856307842,
+    "failure_fraction": 0.003896736483195324
+   },
+   "0.5": {
+    "inserts": 2136,
+    "mean_attempts": 5.349250936329588,
+    "failure_fraction": 0.040262172284644196
+   },
+   "0.55": {
+    "inserts": 2270,
+    "mean_attempts": 7.807929515418502,
+    "failure_fraction": 0.09691629955947137
+   },
+   "0.6": {
+    "inserts": 2473,
+    "mean_attempts": 10.512333198544278,
+    "failure_fraction": 0.17306914678528104
+   },
+   "0.65": {
+    "inserts": 2814,
+    "mean_attempts": 13.671997157071784,
+    "failure_fraction": 0.27149964463397297
+   },
+   "0.7": {
+    "inserts": 3347,
+    "mean_attempts": 17.083955781296684,
+    "failure_fraction": 0.38900507917538096
+   },
+   "0.75": {
+    "inserts": 4177,
+    "mean_attempts": 20.286808714388318,
+    "failure_fraction": 0.509217141489107
+   },
+   "0.8": {
+    "inserts": 5367,
+    "mean_attempts": 22.966834358114404,
+    "failure_fraction": 0.6180361468231786
+   },
+   "0.85": {
+    "inserts": 7545,
+    "mean_attempts": 25.84546056991385,
+    "failure_fraction": 0.7289595758780649
+   },
+   "0.9": {
+    "inserts": 13691,
+    "mean_attempts": 28.591921700387115,
+    "failure_fraction": 0.8502665984953619
+   },
+   "0.95": {
+    "inserts": 32964,
+    "mean_attempts": 30.88390365246936,
+    "failure_fraction": 0.9504004368401893
+   }
+  },
+  "3": {
+   "0.0": {
+    "inserts": 3075,
+    "mean_attempts": 1.0273170731707317,
+    "failure_fraction": 0.0
+   },
+   "0.05": {
+    "inserts": 3070,
+    "mean_attempts": 1.090228013029316,
+    "failure_fraction": 0.0
+   },
+   "0.1": {
+    "inserts": 3075,
+    "mean_attempts": 1.1476422764227643,
+    "failure_fraction": 0.0
+   },
+   "0.15": {
+    "inserts": 3070,
+    "mean_attempts": 1.2270358306188924,
+    "failure_fraction": 0.0
+   },
+   "0.2": {
+    "inserts": 3070,
+    "mean_attempts": 1.3084690553745928,
+    "failure_fraction": 0.0
+   },
+   "0.25": {
+    "inserts": 3075,
+    "mean_attempts": 1.393821138211382,
+    "failure_fraction": 0.0
+   },
+   "0.3": {
+    "inserts": 3070,
+    "mean_attempts": 1.5338762214983714,
+    "failure_fraction": 0.0
+   },
+   "0.35": {
+    "inserts": 3075,
+    "mean_attempts": 1.6959349593495936,
+    "failure_fraction": 0.0
+   },
+   "0.4": {
+    "inserts": 3070,
+    "mean_attempts": 1.8954397394136808,
+    "failure_fraction": 0.0
+   },
+   "0.45": {
+    "inserts": 3070,
+    "mean_attempts": 2.0908794788273615,
+    "failure_fraction": 0.0
+   },
+   "0.5": {
+    "inserts": 3075,
+    "mean_attempts": 2.508617886178862,
+    "failure_fraction": 0.0
+   },
+   "0.55": {
+    "inserts": 3070,
+    "mean_attempts": 2.798697068403909,
+    "failure_fraction": 0.0
+   },
+   "0.6": {
+    "inserts": 3076,
+    "mean_attempts": 3.5916775032509753,
+    "failure_fraction": 0.00032509752925877764
+   },
+   "0.65": {
+    "inserts": 3072,
+    "mean_attempts": 4.342447916666667,
+    "failure_fraction": 0.0006510416666666666
+   },
+   "0.7": {
+    "inserts": 3084,
+    "mean_attempts": 5.751621271076524,
+    "failure_fraction": 0.004539559014267186
+   },
+   "0.75": {
+    "inserts": 3182,
+    "mean_attempts": 8.433060967944689,
+    "failure_fraction": 0.033626649905719674
+   },
+   "0.8": {
+    "inserts": 3503,
+    "mean_attempts": 12.71081929774479,
+    "failure_fraction": 0.12360833571224665
+   },
+   "0.85": {
+    "inserts": 4940,
+    "mean_attempts": 19.254858299595142,
+    "failure_fraction": 0.3775303643724696
+   },
+   "0.9": {
+    "inserts": 11221,
+    "mean_attempts": 26.55529810177346,
+    "failure_fraction": 0.7264058461812672
+   },
+   "0.95": {
+    "inserts": 29856,
+    "mean_attempts": 30.34512325830654,
+    "failure_fraction": 0.9177719721329046
+   }
+  },
+  "4": {
+   "0.0": {
+    "inserts": 4100,
+    "mean_attempts": 1.0307317073170732,
+    "failure_fraction": 0.0
+   },
+   "0.05": {
+    "inserts": 4095,
+    "mean_attempts": 1.0874236874236873,
+    "failure_fraction": 0.0
+   },
+   "0.1": {
+    "inserts": 4095,
+    "mean_attempts": 1.1428571428571428,
+    "failure_fraction": 0.0
+   },
+   "0.15": {
+    "inserts": 4095,
+    "mean_attempts": 1.2200244200244201,
+    "failure_fraction": 0.0
+   },
+   "0.2": {
+    "inserts": 4095,
+    "mean_attempts": 1.3115995115995116,
+    "failure_fraction": 0.0
+   },
+   "0.25": {
+    "inserts": 4100,
+    "mean_attempts": 1.4065853658536585,
+    "failure_fraction": 0.0
+   },
+   "0.3": {
+    "inserts": 4095,
+    "mean_attempts": 1.4942612942612943,
+    "failure_fraction": 0.0
+   },
+   "0.35": {
+    "inserts": 4095,
+    "mean_attempts": 1.6576312576312577,
+    "failure_fraction": 0.0
+   },
+   "0.4": {
+    "inserts": 4095,
+    "mean_attempts": 1.8295482295482295,
+    "failure_fraction": 0.0
+   },
+   "0.45": {
+    "inserts": 4095,
+    "mean_attempts": 2.0427350427350426,
+    "failure_fraction": 0.0
+   },
+   "0.5": {
+    "inserts": 4100,
+    "mean_attempts": 2.3295121951219513,
+    "failure_fraction": 0.0
+   },
+   "0.55": {
+    "inserts": 4095,
+    "mean_attempts": 2.60976800976801,
+    "failure_fraction": 0.0
+   },
+   "0.6": {
+    "inserts": 4095,
+    "mean_attempts": 3.0935286935286936,
+    "failure_fraction": 0.0
+   },
+   "0.65": {
+    "inserts": 4095,
+    "mean_attempts": 3.7943833943833942,
+    "failure_fraction": 0.0
+   },
+   "0.7": {
+    "inserts": 4095,
+    "mean_attempts": 4.680586080586081,
+    "failure_fraction": 0.0
+   },
+   "0.75": {
+    "inserts": 4114,
+    "mean_attempts": 6.320855614973262,
+    "failure_fraction": 0.003403014098201264
+   },
+   "0.8": {
+    "inserts": 4230,
+    "mean_attempts": 8.765248226950355,
+    "failure_fraction": 0.031914893617021274
+   },
+   "0.85": {
+    "inserts": 4761,
+    "mean_attempts": 13.63600084015963,
+    "failure_fraction": 0.13988657844990549
+   },
+   "0.9": {
+    "inserts": 7182,
+    "mean_attempts": 21.126287942077415,
+    "failure_fraction": 0.4298245614035088
+   },
+   "0.95": {
+    "inserts": 24554,
+    "mean_attempts": 29.56911297548261,
+    "failure_fraction": 0.8666205098965545
+   }
+  },
+  "8": {
+   "0.0": {
+    "inserts": 8195,
+    "mean_attempts": 1.0257474069554606,
+    "failure_fraction": 0.0
+   },
+   "0.05": {
+    "inserts": 8190,
+    "mean_attempts": 1.0792429792429792,
+    "failure_fraction": 0.0
+   },
+   "0.1": {
+    "inserts": 8195,
+    "mean_attempts": 1.148261134838316,
+    "failure_fraction": 0.0
+   },
+   "0.15": {
+    "inserts": 8190,
+    "mean_attempts": 1.2052503052503052,
+    "failure_fraction": 0.0
+   },
+   "0.2": {
+    "inserts": 8190,
+    "mean_attempts": 1.2874236874236875,
+    "failure_fraction": 0.0
+   },
+   "0.25": {
+    "inserts": 8195,
+    "mean_attempts": 1.3923123856009763,
+    "failure_fraction": 0.0
+   },
+   "0.3": {
+    "inserts": 8190,
+    "mean_attempts": 1.5047619047619047,
+    "failure_fraction": 0.0
+   },
+   "0.35": {
+    "inserts": 8195,
+    "mean_attempts": 1.6106162294081756,
+    "failure_fraction": 0.0
+   },
+   "0.4": {
+    "inserts": 8190,
+    "mean_attempts": 1.782905982905983,
+    "failure_fraction": 0.0
+   },
+   "0.45": {
+    "inserts": 8190,
+    "mean_attempts": 1.9548229548229548,
+    "failure_fraction": 0.0
+   },
+   "0.5": {
+    "inserts": 8195,
+    "mean_attempts": 2.182672361195851,
+    "failure_fraction": 0.0
+   },
+   "0.55": {
+    "inserts": 8190,
+    "mean_attempts": 2.4492063492063494,
+    "failure_fraction": 0.0
+   },
+   "0.6": {
+    "inserts": 8195,
+    "mean_attempts": 2.829652226967663,
+    "failure_fraction": 0.0
+   },
+   "0.65": {
+    "inserts": 8190,
+    "mean_attempts": 3.27997557997558,
+    "failure_fraction": 0.0
+   },
+   "0.7": {
+    "inserts": 8191,
+    "mean_attempts": 3.9836405811256257,
+    "failure_fraction": 0.00012208521548040532
+   },
+   "0.75": {
+    "inserts": 8198,
+    "mean_attempts": 5.0350085386679675,
+    "failure_fraction": 0.00036594291290558675
+   },
+   "0.8": {
+    "inserts": 8243,
+    "mean_attempts": 6.771563751061507,
+    "failure_fraction": 0.006429697925512556
+   },
+   "0.85": {
+    "inserts": 8474,
+    "mean_attempts": 9.404413500118007,
+    "failure_fraction": 0.03292423884824168
+   },
+   "0.9": {
+    "inserts": 10010,
+    "mean_attempts": 15.285514485514485,
+    "failure_fraction": 0.18181818181818182
+   },
+   "0.95": {
+    "inserts": 17112,
+    "mean_attempts": 25.289621318373072,
+    "failure_fraction": 0.6172276764843385
+   }
+  }
+ },
+ "fig13": {
+  "4": {
+   "0.0": {
+    "inserts": 3075,
+    "insert": 1.0273170731707317,
+    "rehash": 0.0,
+    "total": 1.0273170731707317,
+    "failures": 0,
+    "resizing_fraction": 0.0
+   },
+   "0.05": {
+    "inserts": 3070,
+    "insert": 1.090228013029316,
+    "rehash": 0.0,
+    "total": 1.090228013029316,
+    "failures": 0,
+    "resizing_fraction": 0.0
+   },
+   "0.1": {
+    "inserts": 3075,
+    "insert": 1.1476422764227643,
+    "rehash": 0.0,
+    "total": 1.1476422764227643,
+    "failures": 0,
+    "resizing_fraction": 0.0
+   },
+   "0.15": {
+    "inserts": 3070,
+    "insert": 1.2270358306188924,
+    "rehash": 0.0,
+    "total": 1.2270358306188924,
+    "failures": 0,
+    "resizing_fraction": 0.0
+   },
+   "0.2": {
+    "inserts": 3070,
+    "insert": 1.3084690553745928,
+    "rehash": 0.0,
+    "total": 1.3084690553745928,
+    "failures": 0,
+    "resizing_fraction": 0.0
+   },
+   "0.25": {
+    "inserts": 3075,
+    "insert": 1.393821138211382,
+    "rehash": 0.0,
+    "total": 1.393821138211382,
+    "failures": 0,
+    "resizing_fraction": 0.0
+   },
+   "0.3": {
+    "inserts": 3070,
+    "insert": 1.5338762214983714,
+    "rehash": 0.0,
+    "total": 1.5338762214983714,
+    "failures": 0,
+    "resizing_fraction": 0.0
+   },
+   "0.35": {
+    "inserts": 3075,
+    "insert": 1.6959349593495936,
+    "rehash": 0.0,
+    "total": 1.6959349593495936,
+    "failures": 0,
+    "resizing_fraction": 0.0
+   },
+   "0.4": {
+    "inserts": 3070,
+    "insert": 1.8954397394136808,
+    "rehash": 0.0,
+    "total": 1.8954397394136808,
+    "failures": 0,
+    "resizing_fraction": 0.0
+   },
+   "0.45": {
+    "inserts": 3070,
+    "insert": 2.0908794788273615,
+    "rehash": 0.0,
+    "total": 2.0908794788273615,
+    "failures": 0,
+    "resizing_fraction": 0.0
+   },
+   "0.5": {
+    "inserts": 3075,
+    "insert": 2.508617886178862,
+    "rehash": 0.0,
+    "total": 2.508617886178862,
+    "failures": 0,
+    "resizing_fraction": 0.0
+   },
+   "0.55": {
+    "inserts": 3070,
+    "insert": 2.798697068403909,
+    "rehash": 0.0016286644951140066,
+    "total": 2.8003257328990228,
+    "failures": 0,
+    "resizing_fraction": 0.0016286644951140066
+   },
+   "0.6": {
+    "inserts": 3075,
+    "insert": 3.296910569105691,
+    "rehash": 1.846829268292683,
+    "total": 5.143739837398374,
+    "failures": 0,
+    "resizing_fraction": 1.0
+   },
+   "0.65": {
+    "inserts": 3070,
+    "insert": 3.5785016286644953,
+    "rehash": 2.0006514657980454,
+    "total": 5.579153094462541,
+    "failures": 1,
+    "resizing_fraction": 1.0
+   },
+   "0.7": {
+    "inserts": 3070,
+    "insert": 3.53257328990228,
+    "rehash": 2.2996742671009773,
+    "total": 5.8322475570032575,
+    "failures": 1,
+    "resizing_fraction": 1.0
+   },
+   "0.75": {
+    "inserts": 3075,
+    "insert": 3.5791869918699186,
+    "rehash": 2.3736585365853657,
+    "total": 5.952845528455285,
+    "failures": 0,
+    "resizing_fraction": 1.0
+   },
+   "0.8": {
+    "inserts": 3070,
+    "insert": 3.4319218241042346,
+    "rehash": 2.4149837133550487,
+    "total": 5.846905537459284,
+    "failures": 0,
+    "resizing_fraction": 1.0
+   },
+   "0.85": {
+    "inserts": 3075,
+    "insert": 3.2809756097560974,
+    "rehash": 2.39479674796748,
+    "total": 5.675772357723577,
+    "failures": 0,
+    "resizing_fraction": 1.0
+   },
+   "0.9": {
+    "inserts": 3070,
+    "insert": 3.160260586319218,
+    "rehash": 2.3612377850162867,
+    "total": 5.521498371335505,
+    "failures": 1,
+    "resizing_fraction": 1.0
+   },
+   "0.95": {
+    "inserts": 3070,
+    "insert": 2.8534201954397393,
+    "rehash": 2.2381107491856675,
+    "total": 5.091530944625407,
+    "failures": 0,
+    "resizing_fraction": 1.0
+   },
+   "1.0": {
+    "inserts": 3075,
+    "insert": 2.686829268292683,
+    "rehash": 2.1902439024390246,
+    "total": 4.877073170731707,
+    "failures": 0,
+    "resizing_fraction": 1.0
+   },
+   "1.05": {
+    "inserts": 3070,
+    "insert": 2.6087947882736158,
+    "rehash": 2.1384364820846904,
+    "total": 4.747231270358307,
+    "failures": 0,
+    "resizing_fraction": 1.0
+   },
+   "1.1": {
+    "inserts": 3075,
+    "insert": 2.428292682926829,
+    "rehash": 2.143089430894309,
+    "total": 4.571382113821138,
+    "failures": 0,
+    "resizing_fraction": 1.0
+   },
+   "1.15": {
+    "inserts": 3070,
+    "insert": 2.271986970684039,
+    "rehash": 2.034201954397394,
+    "total": 4.306188925081433,
+    "failures": 0,
+    "resizing_fraction": 1.0
+   },
+   "1.2": {
+    "inserts": 3070,
+    "insert": 2.2390879478827364,
+    "rehash": 1.9996742671009773,
+    "total": 4.238762214983713,
+    "failures": 0,
+    "resizing_fraction": 1.0
+   },
+   "1.25": {
+    "inserts": 3075,
+    "insert": 2.1346341463414635,
+    "rehash": 1.9726829268292683,
+    "total": 4.107317073170732,
+    "failures": 0,
+    "resizing_fraction": 1.0
+   },
+   "1.3": {
+    "inserts": 3070,
+    "insert": 2.086644951140065,
+    "rehash": 1.9078175895765472,
+    "total": 3.9944625407166123,
+    "failures": 0,
+    "resizing_fraction": 1.0
+   },
+   "1.35": {
+    "inserts": 3075,
+    "insert": 1.9258536585365853,
+    "rehash": 1.9427642276422765,
+    "total": 3.868617886178862,
+    "failures": 0,
+    "resizing_fraction": 1.0
+   },
+   "1.4": {
+    "inserts": 3070,
+    "insert": 1.911726384364821,
+    "rehash": 1.9006514657980456,
+    "total": 3.8123778501628665,
+    "failures": 0,
+    "resizing_fraction": 1.0
+   },
+   "1.45": {
+    "inserts": 3070,
+    "insert": 1.8889250814332248,
+    "rehash": 1.91628664495114,
+    "total": 3.805211726384365,
+    "failures": 0,
+    "resizing_fraction": 1.0
+   },
+   "1.5": {
+    "inserts": 3075,
+    "insert": 1.8208130081300813,
+    "rehash": 1.8543089430894308,
+    "total": 3.6751219512195124,
+    "failures": 0,
+    "resizing_fraction": 1.0
+   },
+   "1.55": {
+    "inserts": 3070,
+    "insert": 1.76742671009772,
+    "rehash": 1.849511400651466,
+    "total": 3.6169381107491856,
+    "failures": 0,
+    "resizing_fraction": 0.998371335504886
+   },
+   "1.6": {
+    "inserts": 3075,
+    "insert": 1.8364227642276423,
+    "rehash": 0.0,
+    "total": 1.8364227642276423,
+    "failures": 0,
+    "resizing_fraction": 0.0
+   },
+   "1.65": {
+    "inserts": 3070,
+    "insert": 1.8338762214983713,
+    "rehash": 0.0,
+    "total": 1.8338762214983713,
+    "failures": 0,
+    "resizing_fraction": 0.0
+   },
+   "1.7": {
+    "inserts": 3070,
+    "insert": 1.936156351791531,
+    "rehash": 0.0,
+    "total": 1.936156351791531,
+    "failures": 0,
+    "resizing_fraction": 0.0
+   },
+   "1.75": {
+    "inserts": 3075,
+    "insert": 1.9817886178861788,
+    "rehash": 0.0,
+    "total": 1.9817886178861788,
+    "failures": 0,
+    "resizing_fraction": 0.0
+   },
+   "1.8": {
+    "inserts": 3070,
+    "insert": 2.035830618892508,
+    "rehash": 0.0,
+    "total": 2.035830618892508,
+    "failures": 0,
+    "resizing_fraction": 0.0
+   },
+   "1.85": {
+    "inserts": 3075,
+    "insert": 2.115772357723577,
+    "rehash": 0.0,
+    "total": 2.115772357723577,
+    "failures": 0,
+    "resizing_fraction": 0.0
+   },
+   "1.9": {
+    "inserts": 3070,
+    "insert": 2.1074918566775245,
+    "rehash": 0.0,
+    "total": 2.1074918566775245,
+    "failures": 0,
+    "resizing_fraction": 0.0
+   },
+   "1.95": {
+    "inserts": 3070,
+    "insert": 2.22442996742671,
+    "rehash": 0.0,
+    "total": 2.22442996742671,
+    "failures": 0,
+    "resizing_fraction": 0.0
+   }
+  },
+  "256": {
+   "0.0": {
+    "inserts": 3075,
+    "insert": 1.0273170731707317,
+    "rehash": 0.0,
+    "total": 1.0273170731707317,
+    "failures": 0,
+    "resizing_fraction": 0.0
+   },
+   "0.05": {
+    "inserts": 3070,
+    "insert": 1.090228013029316,
+    "rehash": 0.0,
+    "total": 1.090228013029316,
+    "failures": 0,
+    "resizing_fraction": 0.0
+   },
+   "0.1": {
+    "inserts": 3075,
+    "insert": 1.1476422764227643,
+    "rehash": 0.0,
+    "total": 1.1476422764227643,
+    "failures": 0,
+    "resizing_fraction": 0.0
+   },
+   "0.15": {
+    "inserts": 3070,
+    "insert": 1.2270358306188924,
+    "rehash": 0.0,
+    "total": 1.2270358306188924,
+    "failures": 0,
+    "resizing_fraction": 0.0
+   },
+   "0.2": {
+    "inserts": 3070,
+    "insert": 1.3084690553745928,
+    "rehash": 0.0,
+    "total": 1.3084690553745928,
+    "failures": 0,
+    "resizing_fraction": 0.0
+   },
+   "0.25": {
+    "inserts": 3075,
+    "insert": 1.393821138211382,
+    "rehash": 0.0,
+    "total": 1.393821138211382,
+    "failures": 0,
+    "resizing_fraction": 0.0
+   },
+   "0.3": {
+    "inserts": 3070,
+    "insert": 1.5338762214983714,
+    "rehash": 0.0,
+    "total": 1.5338762214983714,
+    "failures": 0,
+    "resizing_fraction": 0.0
+   },
+   "0.35": {
+    "inserts": 3075,
+    "insert": 1.6959349593495936,
+    "rehash": 0.0,
+    "total": 1.6959349593495936,
+    "failures": 0,
+    "resizing_fraction": 0.0
+   },
+   "0.4": {
+    "inserts": 3070,
+    "insert": 1.8954397394136808,
+    "rehash": 0.0,
+    "total": 1.8954397394136808,
+    "failures": 0,
+    "resizing_fraction": 0.0
+   },
+   "0.45": {
+    "inserts": 3070,
+    "insert": 2.0908794788273615,
+    "rehash": 0.0,
+    "total": 2.0908794788273615,
+    "failures": 0,
+    "resizing_fraction": 0.0
+   },
+   "0.5": {
+    "inserts": 3075,
+    "insert": 2.508617886178862,
+    "rehash": 0.0,
+    "total": 2.508617886178862,
+    "failures": 0,
+    "resizing_fraction": 0.0
+   },
+   "0.55": {
+    "inserts": 3070,
+    "insert": 2.798697068403909,
+    "rehash": 0.0016286644951140066,
+    "total": 2.8003257328990228,
+    "failures": 0,
+    "resizing_fraction": 0.0016286644951140066
+   },
+   "0.6": {
+    "inserts": 3075,
+    "insert": 3.288130081300813,
+    "rehash": 1.839349593495935,
+    "total": 5.127479674796748,
+    "failures": 0,
+    "resizing_fraction": 1.0
+   },
+   "0.65": {
+    "inserts": 3070,
+    "insert": 3.5355048859934852,
+    "rehash": 1.9824104234527686,
+    "total": 5.517915309446254,
+    "failures": 0,
+    "resizing_fraction": 1.0
+   },
+   "0.7": {
+    "inserts": 3070,
+    "insert": 3.5794788273615636,
+    "rehash": 2.2006514657980456,
+    "total": 5.780130293159609,
+    "failures": 2,
+    "resizing_fraction": 1.0
+   },
+   "0.75": {
+    "inserts": 3075,
+    "insert": 3.4230894308943087,
+    "rehash": 2.2016260162601626,
+    "total": 5.624715447154472,
+    "failures": 0,
+    "resizing_fraction": 1.0
+   },
+   "0.8": {
+    "inserts": 3070,
+    "insert": 3.2029315960912053,
+    "rehash": 2.1644951140065145,
+    "total": 5.36742671009772,
+    "failures": 0,
+    "resizing_fraction": 1.0
+   },
+   "0.85": {
+    "inserts": 3075,
+    "insert": 3.008130081300813,
+    "rehash": 1.9622764227642275,
+    "total": 4.970406504065041,
+    "failures": 0,
+    "resizing_fraction": 1.0
+   },
+   "0.9": {
+    "inserts": 3070,
+    "insert": 2.7501628664495112,
+    "rehash": 2.006514657980456,
+    "total": 4.756677524429968,
+    "failures": 0,
+    "resizing_fraction": 1.0
+   },
+   "0.95": {
+    "inserts": 3070,
+    "insert": 2.5084690553745927,
+    "rehash": 1.876872964169381,
+    "total": 4.385342019543974,
+    "failures": 0,
+    "resizing_fraction": 1.0
+   },
+   "1.0": {
+    "inserts": 3075,
+    "insert": 2.259186991869919,
+    "rehash": 1.7596747967479676,
+    "total": 4.018861788617886,
+    "failures": 0,
+    "resizing_fraction": 1.0
+   },
+   "1.05": {
+    "inserts": 3070,
+    "insert": 2.0338762214983714,
+    "rehash": 1.6732899022801302,
+    "total": 3.7071661237785016,
+    "failures": 0,
+    "resizing_fraction": 1.0
+   },
+   "1.1": {
+    "inserts": 3075,
+    "insert": 1.8858536585365853,
+    "rehash": 1.5291056910569105,
+    "total": 3.414959349593496,
+    "failures": 0,
+    "resizing_fraction": 1.0
+   },
+   "1.15": {
+    "inserts": 3070,
+    "insert": 1.7501628664495115,
+    "rehash": 1.450814332247557,
+    "total": 3.2009771986970685,
+    "failures": 0,
+    "resizing_fraction": 1.0
+   },
+   "1.2": {
+    "inserts": 3070,
+    "insert": 1.6091205211726385,
+    "rehash": 1.403257328990228,
+    "total": 3.0123778501628666,
+    "failures": 0,
+    "resizing_fraction": 1.0
+   },
+   "1.25": {
+    "inserts": 3075,
+    "insert": 1.5102439024390244,
+    "rehash": 1.2930081300813008,
+    "total": 2.803252032520325,
+    "failures": 0,
+    "resizing_fraction": 1.0
+   },
+   "1.3": {
+    "inserts": 3070,
+    "insert": 1.3840390879478828,
+    "rehash": 1.237785016286645,
+    "total": 2.621824104234528,
+    "failures": 0,
+    "resizing_fraction": 1.0
+   },
+   "1.35": {
+    "inserts": 3075,
+    "insert": 1.2705691056910569,
+    "rehash": 1.1739837398373985,
+    "total": 2.444552845528455,
+    "failures": 0,
+    "resizing_fraction": 1.0
+   },
+   "1.4": {
+    "inserts": 3070,
+    "insert": 1.217915309446254,
+    "rehash": 1.1218241042345276,
+    "total": 2.339739413680782,
+    "failures": 0,
+    "resizing_fraction": 1.0
+   },
+   "1.45": {
+    "inserts": 3070,
+    "insert": 1.142671009771987,
+    "rehash": 1.0631921824104233,
+    "total": 2.2058631921824103,
+    "failures": 0,
+    "resizing_fraction": 1.0
+   },
+   "1.5": {
+    "inserts": 3075,
+    "insert": 1.0803252032520325,
+    "rehash": 1.0253658536585366,
+    "total": 2.105691056910569,
+    "failures": 0,
+    "resizing_fraction": 1.0
+   },
+   "1.55": {
+    "inserts": 3070,
+    "insert": 1.0309446254071661,
+    "rehash": 0.9820846905537459,
+    "total": 2.013029315960912,
+    "failures": 0,
+    "resizing_fraction": 0.998371335504886
+   },
+   "1.6": {
+    "inserts": 3075,
+    "insert": 1.0061788617886178,
+    "rehash": 0.0,
+    "total": 1.0061788617886178,
+    "failures": 0,
+    "resizing_fraction": 0.0
+   },
+   "1.65": {
+    "inserts": 3070,
+    "insert": 1.0061889250814333,
+    "rehash": 0.0,
+    "total": 1.0061889250814333,
+    "failures": 0,
+    "resizing_fraction": 0.0
+   },
+   "1.7": {
+    "inserts": 3070,
+    "insert": 1.004885993485342,
+    "rehash": 0.0,
+    "total": 1.004885993485342,
+    "failures": 0,
+    "resizing_fraction": 0.0
+   },
+   "1.75": {
+    "inserts": 3075,
+    "insert": 1.0058536585365854,
+    "rehash": 0.0,
+    "total": 1.0058536585365854,
+    "failures": 0,
+    "resizing_fraction": 0.0
+   },
+   "1.8": {
+    "inserts": 3070,
+    "insert": 1.0055374592833877,
+    "rehash": 0.0,
+    "total": 1.0055374592833877,
+    "failures": 0,
+    "resizing_fraction": 0.0
+   },
+   "1.85": {
+    "inserts": 3075,
+    "insert": 1.0078048780487805,
+    "rehash": 0.0,
+    "total": 1.0078048780487805,
+    "failures": 0,
+    "resizing_fraction": 0.0
+   },
+   "1.9": {
+    "inserts": 3070,
+    "insert": 1.0074918566775244,
+    "rehash": 0.0,
+    "total": 1.0074918566775244,
+    "failures": 0,
+    "resizing_fraction": 0.0
+   },
+   "1.95": {
+    "inserts": 3070,
+    "insert": 1.00814332247557,
+    "rehash": 0.0,
+    "total": 1.00814332247557,
+    "failures": 0,
+    "resizing_fraction": 0.0
+   }
+  }
+ }
+}

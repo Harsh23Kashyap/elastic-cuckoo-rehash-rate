@@ -1,0 +1,3 @@
+# structural numbers: publication year of the paper, CC BY license version
+2020
+4.0
